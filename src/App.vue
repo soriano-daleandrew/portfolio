@@ -946,13 +946,312 @@
     </div>
   </section>
 
-  <section id="PROJECTS" :style="{color: color.offWhite,}" class="bg-black">
-    PROJECTS
+  <section id="PROJECTS" :style="{color: color.offWhite,}" class="bg-black pt-17.5">
+    <div class="flex flex-col gap-4 pb-4">
+      <!-- Project 1 -->
+      <div class="px-4">
+        <p class="text-sm font-medium tracking-wider whitespace-nowrap pb-2">
+          TinyThinker
+        </p>
+        <div class="container">
+          <div class="carousel">
+              <div class="slider">
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker7.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker8.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker9.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker10.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker11.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker12.png" alt="" class="h-full block">
+                </div>
+
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker7.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker8.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker9.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker10.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker11.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/tinythinker/tinythinker12.png" alt="" class="h-full block">
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="px-4">
+        <p class="text-sm font-medium tracking-wider whitespace-nowrap pb-2">
+          lacee
+        </p>
+        <div class="container">
+          <div class="carousel">
+              <div class="slider">
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee7.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee8.png" alt="" class="h-full block">
+                </div>
+
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee7.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/lacee/lacee8.png" alt="" class="h-full block">
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="px-4">
+        <p class="text-sm font-medium tracking-wider whitespace-nowrap pb-2">
+          ComSci RegEntry
+        </p>
+        <div class="container">
+          <div class="carousel">
+              <div class="slider">
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry6.png" alt="" class="h-full block">
+                </div>
+
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/comsci-regentry/comsci-regentry6.png" alt="" class="h-full block">
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="px-4">
+        <p class="text-sm font-medium tracking-wider whitespace-nowrap pb-2">
+          Bubble Sheet AI
+        </p>
+        <div class="container">
+          <div class="carousel">
+              <div class="slider">
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai7.png" alt="" class="h-full block">
+                </div>
+
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai1.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai2.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai3.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai4.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai5.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai6.png" alt="" class="h-full block">
+                </div>
+                <div class="screenshot">
+                  <img src="/screenshots/bubble-sheet-ai/bubble-sheet-ai7.png" alt="" class="h-full block">
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </section>
 </template>
 
 <style scoped>
   p {
     margin: 0;
+  }
+
+  .container {
+    position: relative;
+    max-width: 100%;
+    height: 50vh;
+  }
+
+  .carousel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  .carousel::-webkit-scrollbar {
+    display: none;
+  }
+
+  .slider {
+    height: 100%;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    animation: reel 60s infinite linear;
+  }
+
+  .screenshot {
+    flex: 0 0 auto;
+    height: 100%;
+    width: max-content;
+  }
+
+  @keyframes reel {
+    from {
+      translate: 0;
+    }
+    to {
+      translate: -50%;
+    }
   }
 </style>
