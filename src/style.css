@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/dm-sans-variablefont.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/dm-sans-italic-variablefont.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Noto Serif JP";
+  src: url("/fonts/noto-serif-jp-variablefont.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-style: normal;
+}

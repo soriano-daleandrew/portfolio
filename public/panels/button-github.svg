@@ -1,0 +1,39 @@
+<svg width="322" height="332" viewBox="0 0 322 332" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 77L16 60.0588V59H0V77Z" fill="#B39DFF"/>
+<path d="M130 0L114 16H113V0H130Z" fill="#B39DFF"/>
+<rect x="114" width="16" height="87" transform="rotate(90 114 0)" fill="#B39DFF"/>
+<rect x="16" y="60" width="16" height="33" transform="rotate(180 16 60)" fill="#B39DFF"/>
+<rect x="322" y="310" width="16" height="77" transform="rotate(180 322 310)" fill="#B39DFF"/>
+<rect x="266" y="332" width="16" height="34" transform="rotate(-90 266 332)" fill="#B39DFF"/>
+<rect x="258" y="326" width="6" height="235" transform="rotate(90 258 326)" fill="#B39DFF"/>
+<rect x="27.4136" y="0.111328" width="16" height="38.4474" transform="rotate(45 27.4136 0.111328)" fill="#B39DFF"/>
+<rect width="6" height="32.439" transform="matrix(-0.707107 0.707107 0.707107 0.707107 4.66284 304.42)" fill="#B39DFF"/>
+<rect x="299.73" y="331.816" width="16" height="31.2026" transform="rotate(-135 299.73 331.816)" fill="#B39DFF"/>
+<rect width="6" height="31.2343" transform="matrix(-0.707107 0.707107 0.707107 0.707107 299.666 0.42334)" fill="#B39DFF"/>
+<rect x="173" y="275" width="6" height="35" fill="#B39DFF"/>
+<rect x="79" y="295" width="6" height="16" transform="rotate(90 79 295)" fill="#B39DFF"/>
+<rect x="52" y="290" width="6" height="16" fill="#B39DFF"/>
+<rect x="84" y="290" width="6" height="16" fill="#B39DFF"/>
+<rect x="111" y="295" width="6" height="16" transform="rotate(90 111 295)" fill="#B39DFF"/>
+<rect x="116" y="290" width="6" height="16" fill="#B39DFF"/>
+<rect x="143" y="295" width="6" height="16" transform="rotate(90 143 295)" fill="#B39DFF"/>
+<rect x="279" y="308" width="6" height="20" transform="rotate(180 279 308)" fill="#B39DFF"/>
+<rect x="266" y="301" width="6" height="20" transform="rotate(-90 266 301)" fill="#B39DFF"/>
+<rect x="148" y="290" width="6" height="16" fill="#B39DFF"/>
+<rect x="243" y="275" width="6" height="55" fill="#B39DFF"/>
+<circle cx="292" cy="169" r="4" fill="#B39DFF"/>
+<circle cx="292" cy="153" r="4" fill="#B39DFF"/>
+<circle cx="292" cy="137" r="4" fill="#B39DFF"/>
+<path d="M270 23L277 30H263L270 23Z" fill="#B39DFF"/>
+<path d="M271 19H290L294 24L288 30H282L271 19Z" fill="#B39DFF"/>
+<path d="M253 19H269L258 30H242L253 19Z" fill="#B39DFF"/>
+<path d="M228 19H247L236 30H228L223 24.5L228 19Z" fill="#B39DFF"/>
+<path d="M322 216L306 232.941V234H322V216Z" fill="#B39DFF"/>
+<path d="M249 332L265.941 316H267V332H249Z" fill="#B39DFF"/>
+<rect x="6" y="309" width="6" height="245" transform="rotate(180 6 309)" fill="#B39DFF"/>
+<rect x="90" y="237" width="6" height="183" transform="rotate(180 90 237)" fill="#B39DFF"/>
+<rect x="18" y="278" width="6" height="290" transform="rotate(-90 18 278)" fill="#B39DFF"/>
+<rect x="322" y="237" width="6" height="215" transform="rotate(180 322 237)" fill="#B39DFF"/>
+<rect x="117" y="6" width="6" height="183" transform="rotate(-90 117 6)" fill="#B39DFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M191.5 58C239.826 58 279 98.1619 279 147.713C279 187.342 253.957 220.96 219.211 232.833C214.775 233.717 213.2 230.915 213.2 228.527C213.2 225.569 213.305 215.91 213.305 203.905C213.305 195.54 210.505 190.08 207.364 187.297C226.85 185.075 247.325 177.488 247.325 143.031C247.325 133.231 243.93 125.233 238.312 118.951C239.222 116.685 242.224 107.56 237.455 95.2046C237.455 95.2046 230.122 92.8007 213.419 104.403C206.427 102.417 198.938 101.418 191.5 101.383C184.062 101.418 176.581 102.417 169.599 104.403C152.878 92.8007 145.528 95.2046 145.528 95.2046C140.776 107.56 143.778 116.685 144.679 118.951C139.088 125.233 135.666 133.231 135.666 143.031C135.666 177.401 156.098 185.104 175.531 187.37C173.029 189.61 170.763 193.562 169.975 199.363C164.988 201.655 152.317 205.623 144.512 191.912C144.512 191.912 139.884 183.292 131.099 182.662C131.099 182.662 122.567 182.549 130.504 188.114C130.504 188.114 136.235 190.87 140.216 201.239C140.216 201.239 145.353 217.251 169.695 211.826C169.739 219.324 169.818 226.392 169.818 228.527C169.818 230.898 168.207 233.673 163.841 232.842C129.069 220.986 104 187.351 104 147.713C104 98.1619 143.183 58 191.5 58Z" fill="#B39DFF"/>
+</svg>
